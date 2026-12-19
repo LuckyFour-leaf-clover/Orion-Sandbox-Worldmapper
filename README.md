@@ -19,7 +19,7 @@ World Mapper — 面向《猎户座沙盒》（Orion Sandbox）及主流改版�
 - [问题反馈 Issues](https://github.com/LuckyFour-leaf-clover/Orion-Sandbox-Worldmapper/issues)
 
 ## 注意
-- 编辑前请建议备份原存档
+- 编辑前建议备份原存档
 - 第三方非官方工具，与官方及改版作者无隶属关系
 - 闭源免费，禁止反编译、二次打包、倒卖或篡改署名
 
