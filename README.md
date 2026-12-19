@@ -10,7 +10,7 @@ World Mapper — 面向《猎户座沙盒》（Orion Sandbox）及主流改版�
 
 当前版本：v0.9.1  
 系统要求：Windows 10 / 11 64 位  
-体积：约 35MB，免安装便携版
+体积：约 40MB，免安装便携版
 
 ## 文档与反馈
 - [使用说明 Wiki](https://github.com/LuckyFour-leaf-clover/Orion-Sandbox-Worldmapper/wiki)
