@@ -1,3 +1,4 @@
+<img width="512" height="512" alt="app_icon_mark" src="https://github.com/user-attachments/assets/399e02d2-121a-4108-9486-0e57590a84de" />
 # Orion Sandbox-World Mapper
 World Mapper — 面向《猎户座沙盒》（Orion Sandbox）及主流改版的免费地图查看与编辑工具
 
