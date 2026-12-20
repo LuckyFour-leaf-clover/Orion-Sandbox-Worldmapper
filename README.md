@@ -1,5 +1,5 @@
 <div align="center">
- <img width="190" alt="app_icon_mark" src="https://github.com/user-attachments/assets/7c213bae-aa60-4f68-9479-b92dbce84ca8" />
+ <img width="180" alt="app_icon_mark" src="https://github.com/user-attachments/assets/6fdecac6-3702-4e2f-9fe3-b070da83d4f0" />
 
 
 # Orion Sandbox-World Mapper
